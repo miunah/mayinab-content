@@ -42,7 +42,8 @@
       "fileSizeBytes": 4063997,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/enem-biologia.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "d1f956ea602b1dae0a949b0912b47e4a4a7af77f1526996c6a8ad4ba9b178cc5"
     },
     {
       "slug": "enem-fisica",
@@ -85,7 +86,8 @@
       "fileSizeBytes": 3576104,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/enem-fisica.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "123d9b66e6840cd60ec6856b2867af164a7e070c17b9a16a35e3eb94bc4d0499"
     },
     {
       "slug": "enem-quimica",
@@ -127,7 +129,8 @@
       "fileSizeBytes": 4184841,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/enem-quimica.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "02fac374225c6d24ca00b19576fc9f3b942da0a6255ec05996a345298e42c801"
     },
     {
       "slug": "enem-geografia-atualidades",
@@ -169,7 +172,8 @@
       "fileSizeBytes": 1414181,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/enem-geografia-atualidades.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "9549c769430ecc229891c042127f11ca6417645a4c17f1a585cbbe1ab97d3682"
     },
     {
       "slug": "enem-historia-do-brasil",
@@ -213,7 +217,8 @@
       "fileSizeBytes": 3259998,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/enem-historia-do-brasil.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "0e1d2e2e4d83dea2dc0a5f385fb3fe69b4ff0d7dcebae4a971598a69ac1d35b3"
     },
     {
       "slug": "enem-literatura-portugues",
@@ -255,7 +260,8 @@
       "fileSizeBytes": 2866703,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/enem-literatura-portugues.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "d378fb0305514d51610671c9a1fd0e66baba0a68e574d5e9e3fd3f246b59dc07"
     },
     {
       "slug": "enem-redacao-nota-1000",
@@ -297,7 +303,8 @@
       "fileSizeBytes": 1348378,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/enem-redacao-nota-1000.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "ef6d6170357c66a9914552688a94dc69da0ef2161b55d75372779cd52a47bb34"
     },
     {
       "slug": "enem-matematica",
@@ -340,7 +347,8 @@
       "fileSizeBytes": 3931100,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/enem-matematica.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "d13436c150ce29a8d94becd9c86bbb5705f33767484cad3b271d9932a36c718f"
     },
     {
       "slug": "concursos-publicos-direito-administrativo",
@@ -384,7 +392,8 @@
       "fileSizeBytes": 4935622,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-direito-administrativo.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "dafa46674a0462a4ebdfab53647257fe1f32f5ca88034d19f2420fd9d2770a9e"
     },
     {
       "slug": "concursos-publicos-direito-constitucional",
@@ -428,7 +437,8 @@
       "fileSizeBytes": 3975510,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-direito-constitucional.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "91bf33b4ad183813401cb4cb60fa637a5a29791c45e65536ac0c9a75e79df999"
     },
     {
       "slug": "concursos-publicos-direito-penal-proc",
@@ -469,7 +479,8 @@
       "fileSizeBytes": 3462194,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-direito-penal-proc.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "f6768e1519e86a8c9ac685970807e9ec81679b5275d5f787717b0fb1ead4c7b3"
     },
     {
       "slug": "concursos-publicos-informatica-ti",
@@ -512,7 +523,8 @@
       "fileSizeBytes": 4668481,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-informatica-ti.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "b7d02de06c4a98c6cb3fd254c8ea8d412a309c63ab551101c1c1f65d848d949b"
     },
     {
       "slug": "concursos-publicos-lingua-portuguesa",
@@ -555,7 +567,8 @@
       "fileSizeBytes": 3157580,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-lingua-portuguesa.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "d89eca48bff96aad5e9f002e8a4c061a06956d9b0185d126033d251d3cc8a33b"
     },
     {
       "slug": "concursos-publicos-matematica",
@@ -598,7 +611,8 @@
       "fileSizeBytes": 2803992,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-matematica.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "17a818041baae226d5bf3354cb9f65a3a20e0db047e9b53ebbf65cd88e243af6"
     },
     {
       "slug": "concursos-publicos-raciocinio-logico",
@@ -640,7 +654,8 @@
       "fileSizeBytes": 2737251,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-raciocinio-logico.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "e38221b1bbc0005c2dd8f9ad2307108afb532fa6c3d45247388080f4c5088fc8"
     },
     {
       "slug": "concursos-publicos-caderno-de-erros",
@@ -682,7 +697,8 @@
       "fileSizeBytes": 1126257,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-caderno-de-erros.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "5b1eb7ae590eb46f8c3fa5b7a4bfa3084610eafbb0e0098c440fc5dd6b463fb4"
     },
     {
       "slug": "concursos-publicos-lei-8112-regimento",
@@ -725,7 +741,8 @@
       "fileSizeBytes": 1585497,
       "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/concursos-publicos-lei-8112-regimento.mayinab",
       "createdAt": "2026-11-28T09:25:06.427795Z",
-      "updatedAt": "2026-11-28T09:25:06.427795Z"
+      "updatedAt": "2026-11-28T09:25:06.427795Z",
+      "contentHash": "3a84d1cdfbd00eec055ce6de7e740ed1be25036d5fa40a746afb551971401ee2"
     },
     {
       "slug": "concurso-prefeitura-de-canoinhas-2025-instrutor-de-informatica-conhecimentos-especificos-informatica",
@@ -889,5 +906,5 @@
       "updatedAt": "2026-03-05T23:01:03.288667+00:00"
     }
   ],
-  "updatedAt": "2026-11-28T09:26:54.452341Z"
+  "updatedAt": "2026-11-28T09:40:56.232295Z"
 }
