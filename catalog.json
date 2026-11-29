@@ -778,16 +778,16 @@
       "totalNotes": 135,
       "totalFlashcards": 74,
       "totalTopics": 24,
-      "version": "1.0.0",
+      "version": "1.0.1",
       "difficulty": "intermediate",
       "isFree": true,
       "isFeatured": true,
       "downloadCount": 0,
-      "fileSizeBytes": 2855932,
-      "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.28/cs-engineering-algorithms-data-structures.mayinab",
-      "contentHash": "62d61c2a4ae9e71dda4deab954f623c19859e26df575e9d0e77a3da7e3598b40",
+      "fileSizeBytes": 2855948,
+      "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.29/cs-engineering-algorithms-data-structures.mayinab",
+      "contentHash": "011dc69c2b377d2cd4d728748dc8191a15da8bc4b9afd459e3249bbf6fcb53a3",
       "createdAt": "2026-11-28T20:27:29.711552Z",
-      "updatedAt": "2026-11-28T20:27:29.711552Z"
+      "updatedAt": "2026-11-29T03:52:28.509006Z"
     },
     {
       "slug": "cs-engineering-operating-systems-concurrency",
@@ -1271,5 +1271,5 @@
       "updatedAt": "2026-03-05T23:01:03.288667+00:00"
     }
   ],
-  "updatedAt": "2026-11-28T20:27:48.236619Z"
+  "updatedAt": "2026-11-29T03:52:50.147762Z"
 }
