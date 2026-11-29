@@ -745,6 +745,93 @@
       "contentHash": "3a84d1cdfbd00eec055ce6de7e740ed1be25036d5fa40a746afb551971401ee2"
     },
     {
+      "slug": "concursos-publicos-direito-previdenciario-inss",
+      "category": "gov_exam",
+      "examName": "Concursos Públicos",
+      "examBoard": "Cebraspe · INSS",
+      "subjectName": "Direito Previdenciário",
+      "area": "Direito Público",
+      "role": "Tribunais, Área Administrativa & Fiscal",
+      "locale": "pt-BR",
+      "country": "BR",
+      "emoji": "🛡️",
+      "colorHex": "#0D9488",
+      "description": "Essencial completo de Direito Previdenciário e Seguridade Social para o INSS: CF/88 (Arts. 194–204), Lei 8.212/91 (Custeio e Salário-de-Contribuição), Lei 8.213/91 (Segurados, Dependentes, Período de Graça, Carência e Benefícios pós-EC 103/19), LOAS/BPC e Ética (Decreto 6.029/07).",
+      "descriptionEn": "Essential Brazilian Social Security Law study pack for INSS exams: Constitutional principles, funding (Law 8.212/91), RGPS insured categories, dependents, grace periods, benefits after EC 103/2019, LOAS/BPC, and federal ethics rules.",
+      "previewTopics": [
+        "Seguridade Social & Custeio (CF/88 & Lei 8.212/91)",
+        "RGPS: Segurados, Dependentes, Período de Graça & Carência (Lei 8.213/91)",
+        "Benefícios do RGPS & Reforma da Previdência (Lei 8.213/91 & EC 103/19)",
+        "Assistência Social (LOAS — Lei 8.742/93), BPC & Ética no INSS"
+      ],
+      "tags": [
+        "concursos",
+        "inss",
+        "direito-previdenciario",
+        "seguridade-social",
+        "rgps",
+        "loas",
+        "bpc",
+        "cebraspe"
+      ],
+      "totalNotes": 18,
+      "totalFlashcards": 24,
+      "totalTopics": 4,
+      "version": "1.0.0",
+      "difficulty": "intermediate",
+      "isFree": true,
+      "isFeatured": true,
+      "downloadCount": 0,
+      "fileSizeBytes": 22674,
+      "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.29/concursos-publicos-direito-previdenciario-inss.mayinab",
+      "contentHash": "dff302e591305d3bcb83404fba61dae369f978e77730ffd47c1f80847c95a2b8",
+      "createdAt": "2026-11-29T19:40:00.135126Z",
+      "updatedAt": "2026-11-29T19:40:00.135126Z"
+    },
+    {
+      "slug": "concursos-publicos-protecao-de-dados-anpd",
+      "category": "gov_exam",
+      "examName": "Concursos Públicos",
+      "examBoard": "Cebraspe · ANPD",
+      "subjectName": "Proteção de Dados & ANPD",
+      "area": "Legislação & Simulados",
+      "role": "Tribunais, Área Administrativa & Fiscal",
+      "locale": "pt-BR",
+      "country": "BR",
+      "emoji": "🔐",
+      "colorHex": "#0284C7",
+      "description": "Essencial completo para o concurso da ANPD: EC 115/2022, LGPD integral (Lei 13.709/18), Lei 14.460/22, Resoluções CD/ANPD nº 1, 2, 4, 15, 18 e 19, Regulação e AIR/ARR (Lei 13.848/19 e Decreto 10.411/20), Marco Civil da Internet e ECA Digital.",
+      "descriptionEn": "Essential study pack for the Brazilian Data Protection Authority (ANPD) exam: Constitutional right to data protection (EC 115/22), full LGPD, ANPD Resolutions 1–19, Regulatory Impact Analysis (AIR/ARR), Marco Civil da Internet, and Digital Child Protection.",
+      "previewTopics": [
+        "LGPD Completa: EC 115/22, Princípios, Bases Legais & Direitos",
+        "ANPD: Estrutura (Lei 14.460/22), Resoluções (1–19), Fiscalização & Sanções",
+        "Regulação (AIR/ARR), Marco Civil da Internet & ECA Digital"
+      ],
+      "tags": [
+        "concursos",
+        "anpd",
+        "lgpd",
+        "protecao-de-dados",
+        "regulacao",
+        "air",
+        "marco-civil",
+        "cebraspe"
+      ],
+      "totalNotes": 14,
+      "totalFlashcards": 18,
+      "totalTopics": 3,
+      "version": "1.0.0",
+      "difficulty": "intermediate",
+      "isFree": true,
+      "isFeatured": true,
+      "downloadCount": 0,
+      "fileSizeBytes": 22839,
+      "downloadUrl": "https://github.com/miunah/mayinab-content/releases/download/v2026.11.29/concursos-publicos-protecao-de-dados-anpd.mayinab",
+      "contentHash": "873348e3a469fff7a969b252ddb3d174ea55229f0f3df362b059e22e4808b37f",
+      "createdAt": "2026-11-29T19:40:00.135126Z",
+      "updatedAt": "2026-11-29T19:40:00.135126Z"
+    },
+    {
       "slug": "cs-engineering-algorithms-data-structures",
       "category": "it_certification",
       "examName": "CS & Engineering",
@@ -1271,5 +1358,5 @@
       "updatedAt": "2026-03-05T23:01:03.288667+00:00"
     }
   ],
-  "updatedAt": "2026-11-29T03:52:50.147762Z"
+  "updatedAt": "2026-11-29T19:40:18.384982Z"
 }
